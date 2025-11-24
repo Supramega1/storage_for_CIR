@@ -1,0 +1,5 @@
+<launch>
+	<!-- Final Exercise1 launch file -->
+	<node pkg="final_exercise1" type="final_exercise1" name="final_exercise1" output="screen">
+	</node>
+</launch>
